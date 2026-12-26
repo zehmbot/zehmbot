@@ -19,9 +19,9 @@
 
 <p>
   <a href="https://github.com/zehmbot/kairos"><img src="https://raw.githubusercontent.com/zehmbot/zehmbot/output/project-1.gif" width="49%" alt="kairos: Make videos with Claude Code. Watch them come alive, point at the frame that&#x27;s wrong, and Claude makes it right." /></a>
-  <a href="https://github.com/zehmbot/ai-factory"><img src="https://raw.githubusercontent.com/zehmbot/zehmbot/output/project-2.gif" width="49%" alt="ai-factory: ai-factory" /></a>
-  <a href="https://github.com/zehmbot/test"><img src="https://raw.githubusercontent.com/zehmbot/zehmbot/output/project-3.gif" width="49%" alt="test: test" /></a>
-  <a href="https://github.com/zehmbot/email-assistant-agent"><img src="https://raw.githubusercontent.com/zehmbot/zehmbot/output/project-4.gif" width="49%" alt="email-assistant-agent: An email assistant agent with authentication, dynamic tools and prompts (middleware), and human-in-the-loop approval before any email is sent, built with LangChain, LangGraph and Google Gemini." /></a>
+  <a href="https://github.com/zehmbot/banana-swing"><img src="https://raw.githubusercontent.com/zehmbot/zehmbot/output/project-2.gif" width="49%" alt="banana-swing: a video game made by the ai-factory project" /></a>
+  <a href="https://github.com/zehmbot/ai-factory"><img src="https://raw.githubusercontent.com/zehmbot/zehmbot/output/project-3.gif" width="49%" alt="ai-factory: ai-factory" /></a>
+  <a href="https://github.com/zehmbot/test"><img src="https://raw.githubusercontent.com/zehmbot/zehmbot/output/project-4.gif" width="49%" alt="test: test" /></a>
 </p>
 <!-- pixel:projects:end -->
 
